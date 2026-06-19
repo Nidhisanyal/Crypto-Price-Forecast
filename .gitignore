@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.pkl
+*.keras
+*.h5
+.env
+.venv/
+venv/
+results/*.pkl
+results/*.keras
+.DS_Store
+.ipynb_checkpoints/
+.streamlit/
+.venv311/
